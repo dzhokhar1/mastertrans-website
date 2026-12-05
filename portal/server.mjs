@@ -262,7 +262,7 @@ export function createPortal({ token, origin, dbPath, siteDir, finalDbPath, tari
         const number = normalizeOrderNumber(form.number);
         const digits = String(form.digits ?? '');
         const renderTrack = (error) => {
-          const html = isPublic ? publicTrackPage({ settings: s, error, values: { number: form.number } }) : homePage({ base, settings: s, error, values: { number: form.number } });
+          const html = isPublic ? publicTrackPage({ settings: s, error, values: { number: form.number } }) : homePage({ base, settings: s, error, values: { number: form.number }, signedInPhone: session(req) });
           return page(200, 'Отслеживание груза', html, isPublic ? [{ title: 'Отследить груз' }] : [], { isPublic });
         };
         if (!number) return renderTrack('Номер заказа выглядит так: МСК5630.');
@@ -401,7 +401,7 @@ export function createPortal({ token, origin, dbPath, siteDir, finalDbPath, tari
         res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
         return res.end(JSON.stringify({ ...syncStatus(db), settings: getSettings() }));
       }
-      if (req.method === 'GET' && path === '/') return page(200, 'Отслеживание груза', homePage({ base, settings: s }));
+      if (req.method === 'GET' && path === '/') return page(200, 'Отслеживание груза', homePage({ base, settings: s, signedInPhone: session(req) }));
       if (req.method === 'POST' && path === '/track') return await handleTrack(false);
 
       const loginOut = (status, html, extra) => page(status, 'Вход в личный кабинет', html, [{ title: 'Вход' }], { extra });
@@ -412,7 +412,7 @@ export function createPortal({ token, origin, dbPath, siteDir, finalDbPath, tari
 
       if (path === '/login' && req.method === 'GET') {
         const ok = Boolean(callCheck || codeLogin || vkid);
-        return loginOut(ok ? 200 : 503, lp({ base, stub: codeLogin, error: ok ? undefined : unavailable }));
+        return loginOut(ok ? 200 : 503, lp({ base, stub: codeLogin, error: ok ? undefined : unavailable, signedInPhone: session(req) }));
       }
       if (path === '/login' && req.method === 'POST') {
         const form = await readBody(req) ?? {};

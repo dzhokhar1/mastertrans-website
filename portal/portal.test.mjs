@@ -484,3 +484,20 @@ test('VK ID: без VKID_CLIENT_ID кнопки нет, /vk-callback отвеч�
     assert.equal((await fetch(`${root}/vk-callback?state=x`)).status, 404);
   } finally { await new Promise(r => app.server.close(r)); }
 });
+
+test('вошедший пользователь видит свой номер и кнопку выхода на главной и на странице входа', async () => {
+  const { app } = setup();
+  await withServer(app, async base => {
+    assert.match(await (await fetch(base + '/')).text(), /Войти по номеру телефона/);
+    await post(base + '/login', { phone: '79004445566' });
+    const cookie = cookieOf(await post(base + '/login/code', { phone: '79004445566', code: '123456' }), 'mt_portal');
+    for (const path of ['/', '/login']) {
+      const html = await (await fetch(base + path, { headers: { cookie } })).text();
+      assert.match(html, /Вы вошли как <strong>\+7 \*\*\* \*\*\*-55-66<\/strong>/, path);
+      assert.match(html, /action="[^"]*\/logout"/, path);
+      assert.doesNotMatch(html, /name="phone"/, path);
+    }
+    assert.equal((await post(base + '/logout', {}, { cookie })).status, 303);
+    assert.match(await (await fetch(base + '/login', { headers: { cookie } })).text(), /name="phone"/, 'после выхода снова форма входа');
+  });
+});

@@ -72,7 +72,14 @@ ${needPhone ? '<label>Последние 4 цифры телефона<input nam
   return `${error ? `<p class="mt-error" role="alert">${esc(error)}</p>` : ''}<section class="mt-card"><h2>Где мой груз</h2>${body}</section>`;
 }
 
-export function homePage({ base, settings, error, values = {} }) {
+// Плашка «вы уже вошли»: видно, под каким номером открыт кабинет, и можно сразу выйти.
+export function signedInCard({ base, phone }) {
+  return `<section class="mt-card"><h2>Личный кабинет</h2><p>Вы вошли как <strong>${esc(maskPhone(phone))}</strong>.</p>
+<div class="mt-actions"><a class="mt-btn" href="${base}/cabinet">В кабинет</a><form method="post" action="${base}/logout"><button class="mt-btn mt-btn-outline" type="submit">Выйти</button></form></div></section>`;
+}
+
+export function homePage({ base, settings, error, values = {}, signedInPhone }) {
+  if (signedInPhone) return `<div class="mt-grid">${trackForm({ action: `${base}/track`, settings, error, values })}${signedInCard({ base, phone: signedInPhone })}</div>`;
   return `<div class="mt-grid">${trackForm({ action: `${base}/track`, settings, error, values })}
 <section class="mt-card"><h2>Личный кабинет</h2><p>Все ваши заказы как отправителя, получателя и плательщика, квитанции и заявки на забор груза.</p><a class="mt-btn" href="${base}/login">Войти по номеру телефона</a></section></div>`;
 }
@@ -82,7 +89,8 @@ export function publicTrackPage({ settings, error, values = {} }) {
 <section class="mt-card"><h2>Заявка или вопрос менеджеру</h2><p>Нужно забрать груз со склада в Москве или узнать детали маршрута? Оформите заявку онлайн или задайте общий вопрос.</p><div class="mt-actions"><a class="mt-btn" href="/pickup">Заявка на забор груза</a><a class="mt-btn mt-btn-outline" href="/inquiry">Общий запрос</a></div></section></div>`;
 }
 
-export function loginPage({ base, step, phone, error, stub, channel, vk }) {
+export function loginPage({ base, step, phone, error, stub, channel, vk, signedInPhone }) {
+  if (signedInPhone && !step) return `<div class="mt-narrow">${signedInCard({ base, phone: signedInPhone })}</div><p class="mt-muted">Чтобы войти с другим номером, сначала выйдите.</p>`;
   const err = error ? `<p class="mt-error" role="alert">${esc(error)}</p>` : '';
   if (step === 'code') {
     const masked = esc(maskPhone(phone));
