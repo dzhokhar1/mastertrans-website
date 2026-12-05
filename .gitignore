@@ -5,3 +5,14 @@ Thumbs.db
 .vscode/
 __pycache__/
 *.pyc
+.questionnaire.env
+.portal.env
+.env
+.env.*
+!.env.example
+questionnaire-data/
+portal-data/
+output/
+docs/private/
+*.bak*
+._*

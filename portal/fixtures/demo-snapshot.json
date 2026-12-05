@@ -1,0 +1,264 @@
+{
+ "maxOrderVersion": "0x0000000000000009",
+ "maxClientVersion": "0x0000000000000009",
+ "dbNow": "2026-09-24T12:00:00",
+ "points": [
+  {
+   "id": "P1",
+   "code": "000000001",
+   "name": "Москва"
+  },
+  {
+   "id": "P2",
+   "code": "000000003",
+   "name": "Хасавюрт"
+  },
+  {
+   "id": "P3",
+   "code": "000000005",
+   "name": "Грозный"
+  },
+  {
+   "id": "P4",
+   "code": "000000002",
+   "name": "Махачкала"
+  },
+  {
+   "id": "P5",
+   "code": "000000004",
+   "name": "Ростов-на-Дону"
+  },
+  {
+   "id": "P6",
+   "code": "ТЛ0000002",
+   "name": "Москва (Южные ворота)"
+  }
+ ],
+ "clients": [
+  {
+   "id": "C1",
+   "name": "Иванов Иван (демо)",
+   "phones": [
+    {
+     "d": "9000000001"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "name": "Петрова Мария (демо)",
+   "phones": [
+    {
+     "d": "9000000002"
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "ООО «Демо-Торг»",
+   "phones": [
+    {
+     "d": "9000000003"
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "name": "Сидоров Ахмед (демо)",
+   "phones": [
+    {
+     "d": "9000000004"
+    }
+   ]
+  }
+ ],
+ "orders": [
+  {
+   "id": "O1",
+   "ver": "0x0000000000000001",
+   "number": "МСК9001",
+   "date": "2026-09-15T10:12:00",
+   "posted": true,
+   "deleted": false,
+   "fromPoint": "P1",
+   "toPoint": "P2",
+   "places": 12,
+   "weight": 340,
+   "volume": 1.6,
+   "cargo": "Хоз.товары",
+   "amount": 4640,
+   "payType": 0,
+   "sender": "C1",
+   "receiver": "C2",
+   "customer": "C2",
+   "paid": 0,
+   "payTotal": 4640
+  },
+  {
+   "id": "O2",
+   "ver": "0x0000000000000002",
+   "number": "МСК9002",
+   "date": "2026-09-18T11:40:00",
+   "posted": true,
+   "deleted": false,
+   "fromPoint": "P1",
+   "toPoint": "P3",
+   "places": 3,
+   "weight": 45,
+   "volume": 0.3,
+   "cargo": "Текстиль",
+   "amount": 930,
+   "payType": 0,
+   "sender": "C3",
+   "receiver": "C2",
+   "customer": "C2",
+   "paid": 930,
+   "payTotal": 930
+  },
+  {
+   "id": "O3",
+   "ver": "0x0000000000000003",
+   "number": "ЮЖВ9003",
+   "date": "2026-09-20T15:05:00",
+   "posted": true,
+   "deleted": false,
+   "fromPoint": "P6",
+   "toPoint": "P4",
+   "places": 40,
+   "weight": 1250,
+   "volume": 6.2,
+   "cargo": "Автозапчасти",
+   "amount": 23560,
+   "payType": 1,
+   "sender": "C3",
+   "receiver": "C4",
+   "customer": "C3",
+   "paid": 0,
+   "payTotal": 23560
+  },
+  {
+   "id": "O4",
+   "ver": "0x0000000000000004",
+   "number": "МСК9004",
+   "date": "2026-09-22T09:30:00",
+   "posted": true,
+   "deleted": false,
+   "fromPoint": "P1",
+   "toPoint": "P2",
+   "places": 1,
+   "weight": 18,
+   "volume": 0.08,
+   "cargo": "Документы",
+   "amount": 700,
+   "payType": 0,
+   "sender": "C2",
+   "receiver": "C4",
+   "customer": "C4",
+   "paid": 0,
+   "payTotal": 700
+  },
+  {
+   "id": "O5",
+   "ver": "0x0000000000000005",
+   "number": "РНД9005",
+   "date": "2026-09-23T13:00:00",
+   "posted": true,
+   "deleted": false,
+   "fromPoint": "P5",
+   "toPoint": "P2",
+   "places": 5,
+   "weight": 260,
+   "volume": 0.9,
+   "cargo": "Бытовая техника",
+   "amount": 2860,
+   "payType": 0,
+   "sender": "C4",
+   "receiver": "C1",
+   "customer": "C1",
+   "paid": 0,
+   "payTotal": 2860
+  }
+ ],
+ "statuses": [
+  {
+   "orderId": "O1",
+   "at": "2026-09-15T10:12:00",
+   "status": "Открыт"
+  },
+  {
+   "orderId": "O1",
+   "at": "2026-09-15T12:12:00",
+   "status": "Принят на склад"
+  },
+  {
+   "orderId": "O1",
+   "at": "2026-09-15T13:12:00",
+   "status": "Размещен"
+  },
+  {
+   "orderId": "O1",
+   "at": "2026-09-16T12:12:00",
+   "status": "Отправлен"
+  },
+  {
+   "orderId": "O2",
+   "at": "2026-09-18T11:40:00",
+   "status": "Открыт"
+  },
+  {
+   "orderId": "O2",
+   "at": "2026-09-18T13:40:00",
+   "status": "Принят на склад"
+  },
+  {
+   "orderId": "O2",
+   "at": "2026-09-18T14:40:00",
+   "status": "Размещен"
+  },
+  {
+   "orderId": "O2",
+   "at": "2026-09-19T13:40:00",
+   "status": "Отправлен"
+  },
+  {
+   "orderId": "O2",
+   "at": "2026-09-21T17:40:00",
+   "status": "Доставлен"
+  },
+  {
+   "orderId": "O2",
+   "at": "2026-09-24T01:40:00",
+   "status": "Закрыт"
+  },
+  {
+   "orderId": "O3",
+   "at": "2026-09-20T15:05:00",
+   "status": "Открыт"
+  },
+  {
+   "orderId": "O3",
+   "at": "2026-09-20T17:05:00",
+   "status": "Принят на склад"
+  },
+  {
+   "orderId": "O3",
+   "at": "2026-09-20T18:05:00",
+   "status": "Размещен"
+  },
+  {
+   "orderId": "O4",
+   "at": "2026-09-22T09:30:00",
+   "status": "Открыт"
+  },
+  {
+   "orderId": "O4",
+   "at": "2026-09-22T11:30:00",
+   "status": "Принят на склад"
+  },
+  {
+   "orderId": "O5",
+   "at": "2026-09-23T13:00:00",
+   "status": "Открыт"
+  }
+ ]
+}
