@@ -1,0 +1,63 @@
+/* Дополнение к стилям сайта: только блоки кабинета, цвета берутся из переменных сайта. */
+.mt-portal-body { padding: 32px 0 64px; display: grid; gap: 24px; }
+.mt-portal-test { margin: 0; padding: 10px 14px; border-radius: 6px; background: var(--box-gray); color: var(--font-low); font-size: 13px; }
+.mt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.mt-card { background: var(--public-card-bg, var(--component-background)); border: 1px solid var(--card-border-gray, var(--border-gray)); border-radius: 12px; padding: 24px; display: grid; gap: 14px; align-content: start; }
+.mt-card h2 { font-size: 22px; line-height: 28px; margin: 0; }
+.mt-card h3 { font-size: 16px; margin: 8px 0 0; }
+.mt-card p { margin: 0; line-height: 1.5; }
+.mt-narrow { max-width: 480px; }
+.mt-muted, .mt-form small { color: var(--font-low); font-size: 13px; }
+.mt-form { display: grid; gap: 14px; }
+.mt-form label { display: grid; gap: 6px; font-size: 14px; font-weight: 500; }
+.mt-form input:not([type=checkbox]), .mt-form select, .mt-form textarea {
+  font: inherit; font-weight: 400; padding: 11px 12px; border: 1px solid var(--border-gray); border-radius: 6px; background: var(--component-background); color: var(--font-dark); width: 100%; box-sizing: border-box; }
+.mt-form input:focus, .mt-form select:focus, .mt-form textarea:focus { outline: 2px solid var(--primary); outline-offset: 0; border-color: var(--primary); }
+.mt-form-grid { display: grid; gap: 14px 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); align-items: end; }
+.mt-fieldset { border: 0; border-top: 1px solid var(--border-gray); margin: 0; padding: 16px 0 4px; }
+.mt-fieldset legend { font-weight: 700; font-size: 16px; padding-right: 10px; }
+.mt-form .mt-check { display: flex; gap: 8px; align-items: center; font-weight: 400; }
+.mt-wide { grid-column: 1 / -1; }
+.mt-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 6px; border: 1px solid var(--primary); background: var(--primary); color: #fff !important; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; width: max-content; max-width: 100%; }
+.mt-btn:hover { filter: brightness(0.95); }
+.mt-btn:disabled { opacity: .55; cursor: not-allowed; }
+.mt-btn-outline { background: transparent; color: var(--primary) !important; }
+.mt-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.mt-actions form { margin: 0; }
+.mt-toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.mt-error { margin: 0; padding: 12px 14px; border-radius: 6px; border: 1px solid var(--error); color: var(--error); }
+.mt-field-error { color: var(--error); font-size: 13px; font-weight: 400; }
+.mt-card-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+.mt-status { padding: 6px 12px; border-radius: 999px; background: var(--primary); color: #fff; font-weight: 600; font-size: 14px; }
+.mt-route { display: flex; gap: 10px; align-items: center; font-size: 18px; font-weight: 600; flex-wrap: wrap; }
+.mt-arrow { color: var(--primary); }
+.mt-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px 24px; margin: 0; }
+.mt-facts dt { color: var(--font-low); font-size: 13px; }
+.mt-facts dd { margin: 2px 0 0; font-weight: 600; }
+.mt-facts-parties { border-top: 1px solid var(--border-gray); padding-top: 14px; }
+.mt-history { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 2px solid var(--primary); display: grid; gap: 10px; }
+.mt-history li { display: grid; grid-template-columns: 130px 1fr; gap: 12px; position: relative; }
+.mt-history li::before { content: ''; position: absolute; left: -24px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: var(--primary); }
+.mt-time { color: var(--font-low); font-variant-numeric: tabular-nums; }
+.mt-badge { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: var(--box-gray); font-size: 12px; font-weight: 600; }
+.mt-badge-ok { color: var(--success); }
+.mt-table-wrap { overflow-x: auto; }
+.mt-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.mt-table th, .mt-table td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border-gray); white-space: nowrap; }
+.mt-table th { color: var(--font-low); font-weight: 500; }
+.mt-list { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.mt-call .mt-call-number { font-size: 26px; padding: 16px 26px; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.mt-call-wait { font-weight: 600; }
+.mt-call-wait::before { content: ''; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 50%; background: var(--primary); animation: mt-pulse 1.2s ease-in-out infinite; }
+.mt-call-expired .mt-call-wait { color: var(--error); }
+.mt-call [hidden] { display: none !important; }
+.mt-call-left { color: var(--font-low); font-variant-numeric: tabular-nums; }
+.mt-call-expired .mt-call-wait::before { display: none; }
+@keyframes mt-pulse { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .mt-call-wait::before { animation: none; } }
+@media (max-width: 639px) {
+  .mt-portal-body { padding: 20px 0 40px; }
+  .mt-card { padding: 18px; }
+  .mt-history li { grid-template-columns: 1fr; gap: 2px; }
+  .mt-btn { width: 100%; }
+}

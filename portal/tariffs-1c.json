@@ -1,0 +1,4483 @@
+{
+  "source": "tl-readonly-sql",
+  "defaultEtaHours": 52,
+  "points": [
+    {
+      "id": "B03D8D72EECD083711F103368468D525",
+      "code": "000000001",
+      "name": "Москва",
+      "deleted": false
+    },
+    {
+      "id": "B03D8D72EECD083711F103368EE81629",
+      "code": "000000002",
+      "name": "Махачкала",
+      "deleted": false
+    },
+    {
+      "id": "B03E8B9715DB150811F10B1E86CF968B",
+      "code": "000000003",
+      "name": "Хасавюрт",
+      "deleted": false
+    },
+    {
+      "id": "B03E8B9715DB150811F10B209E4DC5B8",
+      "code": "000000004",
+      "name": "Ростов-на-Дону",
+      "deleted": false
+    },
+    {
+      "id": "B03E8B9715DB150811F10B20B3A73A4B",
+      "code": "000000005",
+      "name": "Грозный",
+      "deleted": false
+    },
+    {
+      "id": "B04282C4B76A228B11F10E94EE751211",
+      "code": "000000006",
+      "name": "Донецк",
+      "deleted": false
+    },
+    {
+      "id": "B04282C4B76A228B11F10E94F6A7A39B",
+      "code": "000000007",
+      "name": "Луганск",
+      "deleted": false
+    },
+    {
+      "id": "B04282C4B76A228B11F10E94FECD7675",
+      "code": "000000008",
+      "name": "Краснодар",
+      "deleted": false
+    },
+    {
+      "id": "B04282C4B76A228B11F10E95055946AD",
+      "code": "000000009",
+      "name": "Пятигорск",
+      "deleted": false
+    },
+    {
+      "id": "B095CE3A9686695311F175625B602ABA",
+      "code": "ТЛ0000001",
+      "name": "Москва (Люблино)",
+      "deleted": false
+    },
+    {
+      "id": "B095CE3A9686695311F1756287B89050",
+      "code": "ТЛ0000002",
+      "name": "Москва (Южные ворота)",
+      "deleted": false
+    },
+    {
+      "id": "B095CE3A9686695311F1756290B413E0",
+      "code": "ТЛ0000003",
+      "name": "Москва (Садовод)",
+      "deleted": false
+    },
+    {
+      "id": "B096CE3A9686695311F1793D60AF0EB8",
+      "code": "ТЛ0000004",
+      "name": "Тольяти",
+      "deleted": false
+    },
+    {
+      "id": "B096CE3A9686695311F1793D7BD6D24D",
+      "code": "ТЛ0000005",
+      "name": "Нижний Новгород",
+      "deleted": false
+    },
+    {
+      "id": "B098B2334C81390E11F179FF4FC3C671",
+      "code": "ТЛ0000006",
+      "name": "Новосибирск",
+      "deleted": false
+    },
+    {
+      "id": "B098B2334C81390E11F179FF67C18D75",
+      "code": "ТЛ0000007",
+      "name": "Сочи",
+      "deleted": false
+    },
+    {
+      "id": "B0A3C7123B118B1711F1899406AF87BF",
+      "code": "ТЛ0000008",
+      "name": "Казань",
+      "deleted": false
+    },
+    {
+      "id": "B0E1A1643CFBD78111F1C94FCC908FB1",
+      "code": "ТЛ0000009",
+      "name": "Нальчик",
+      "deleted": false
+    },
+    {
+      "id": "B0E7C61D603A071011F1D75E0140C154",
+      "code": "ТЛ0000010",
+      "name": "Санкт Петербург",
+      "deleted": false
+    },
+    {
+      "id": "B105CF7810B7B61511F1E98EC9F5A7FB",
+      "code": "ТЛ0000011",
+      "name": "Волжский",
+      "deleted": false
+    },
+    {
+      "id": "B105CF7810B7B61511F1E98EDBA0FE48",
+      "code": "ТЛ0000012",
+      "name": "Урус-Мартан",
+      "deleted": false
+    }
+  ],
+  "routeTariffs": [
+    {
+      "routeId": "B03D8D72EECD083711F103368EE8163C",
+      "routeName": "Москва - Махачкала",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B03D8D72EECD083711F103368EE81629",
+      "serviceId": "B03D8D72EECD083711F1028A923E14A2",
+      "serviceName": "Грузоперевозка Москва - Махачкала",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 700.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва - Махачкала ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 12.0,
+          "volTo": 1.01,
+          "pricePerM3": 3000.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 11.6,
+          "volTo": 5.01,
+          "pricePerM3": 2900.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 11.2,
+          "volTo": 10.01,
+          "pricePerM3": 2800.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 10.8,
+          "volTo": 20.01,
+          "pricePerM3": 2700.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 10.4,
+          "volTo": 80.01,
+          "pricePerM3": 2600.0
+        }
+      ]
+    },
+    {
+      "routeId": "B03E8B9715DB150811F10B1E73D873F2",
+      "routeName": "Москва - Хасавюрт",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "serviceId": "B03D8D72EECD083711F1028A84C54BAA",
+      "serviceName": "Грузоперевозка Москва - Хасавюрт",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 700.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва - Хасавюрт ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 12.0,
+          "volTo": 1.01,
+          "pricePerM3": 3000.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 11.6,
+          "volTo": 5.01,
+          "pricePerM3": 2900.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 11.2,
+          "volTo": 10.01,
+          "pricePerM3": 2800.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 10.8,
+          "volTo": 20.01,
+          "pricePerM3": 2700.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 10.4,
+          "volTo": 80.01,
+          "pricePerM3": 2600.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E940A145BEC",
+      "routeName": "Москва - Грозный",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "serviceId": "B03D8D72EECD083711F1028AA3DF01DF",
+      "serviceName": "Грузоперевозка Москва - Грозный",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 700.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва - Грозный ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 12.4,
+          "volTo": 1.01,
+          "pricePerM3": 3100.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 12.0,
+          "volTo": 5.01,
+          "pricePerM3": 3000.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 11.6,
+          "volTo": 10.01,
+          "pricePerM3": 2900.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 11.2,
+          "volTo": 20.01,
+          "pricePerM3": 2800.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 10.8,
+          "volTo": 80.01,
+          "pricePerM3": 2700.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E9432D712BD",
+      "routeName": "Москва - Ростов-на-Дону",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B03D8D72EECD083711F1028B5982A19F",
+      "serviceName": "Грузоперевозка Москва - Ростов-на-Дону",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 700.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва - Ростов-на-Дону ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 12.0,
+          "volTo": 1.01,
+          "pricePerM3": 3000.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 11.2,
+          "volTo": 5.01,
+          "pricePerM3": 2800.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 10.8,
+          "volTo": 10.01,
+          "pricePerM3": 2700.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 10.4,
+          "volTo": 20.01,
+          "pricePerM3": 2600.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 10.0,
+          "volTo": 80.01,
+          "pricePerM3": 2500.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E9494A2B9C3",
+      "routeName": "Москва - Пятигорск",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B04282C4B76A228B11F10E95055946AD",
+      "serviceId": "B03E8B9715DB150811F10B277A101C0C",
+      "serviceName": "Грузоперевозка Москва - Пятигорск",
+      "period": "2026-02-20T00:00:00",
+      "density": 250.0,
+      "minPrice": 700.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва - Пятигорск ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 11.6,
+          "volTo": 1.01,
+          "pricePerM3": 2900.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 11.2,
+          "volTo": 5.01,
+          "pricePerM3": 2800.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 10.8,
+          "volTo": 10.01,
+          "pricePerM3": 2700.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 10.4,
+          "volTo": 20.01,
+          "pricePerM3": 2600.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 10.0,
+          "volTo": 80.01,
+          "pricePerM3": 2500.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E94AFF37FB4",
+      "routeName": "Москва - Донецк",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B04282C4B76A228B11F10E94EE751211",
+      "serviceId": "B03D8D72EECD083711F1028B78C424C5",
+      "serviceName": "Грузоперевозка Москва - Донецк",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва - Донецк ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 21.2,
+          "volTo": 1.01,
+          "pricePerM3": 5300.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 20.4,
+          "volTo": 5.01,
+          "pricePerM3": 5100.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 20.0,
+          "volTo": 10.01,
+          "pricePerM3": 5000.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 19.2,
+          "volTo": 20.01,
+          "pricePerM3": 4800.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 19.0,
+          "volTo": 80.01,
+          "pricePerM3": 4750.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E94BDC7A07B",
+      "routeName": "Москва - Луганск",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B04282C4B76A228B11F10E94F6A7A39B",
+      "serviceId": "B03D8D72EECD083711F1028DD3BAD9A4",
+      "serviceName": "Грузоперевозка Москва - Луганск",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва - Луганск ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 21.6,
+          "volTo": 1.01,
+          "pricePerM3": 5400.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 20.8,
+          "volTo": 5.01,
+          "pricePerM3": 5200.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 20.4,
+          "volTo": 10.01,
+          "pricePerM3": 5100.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 19.6,
+          "volTo": 20.01,
+          "pricePerM3": 4900.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 19.4,
+          "volTo": 80.01,
+          "pricePerM3": 4850.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E958F1A9586",
+      "routeName": "Москва (Люблино) - Грозный",
+      "fromPoint": "B095CE3A9686695311F175625B602ABA",
+      "toPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "serviceId": "B03D8D72EECD083711F1028C4C53808D",
+      "serviceName": "Грузоперевозка Москва (Люблино) - Грозный",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Люблино) - Грозный ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 15.2,
+          "volTo": 1.01,
+          "pricePerM3": 3800.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 14.8,
+          "volTo": 5.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 14.4,
+          "volTo": 10.01,
+          "pricePerM3": 3600.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 14.0,
+          "volTo": 20.01,
+          "pricePerM3": 3500.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 13.6,
+          "volTo": 80.01,
+          "pricePerM3": 3400.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E95A1268395",
+      "routeName": "Москва (Люблино) - Хасавюрт",
+      "fromPoint": "B095CE3A9686695311F175625B602ABA",
+      "toPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "serviceId": "B03D8D72EECD083711F1028C389B3FCE",
+      "serviceName": "Грузоперевозка Москва (Люблино) - Хасавюрт",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Люблино) - Хасавюрт ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 14.8,
+          "volTo": 1.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 14.4,
+          "volTo": 5.01,
+          "pricePerM3": 3600.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 14.0,
+          "volTo": 10.01,
+          "pricePerM3": 3500.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 13.6,
+          "volTo": 20.01,
+          "pricePerM3": 3400.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 13.2,
+          "volTo": 80.01,
+          "pricePerM3": 3300.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E95B33381FD",
+      "routeName": "Москва (Люблино) - Махачкала",
+      "fromPoint": "B095CE3A9686695311F175625B602ABA",
+      "toPoint": "B03D8D72EECD083711F103368EE81629",
+      "serviceId": "B03D8D72EECD083711F1028C4335DC35",
+      "serviceName": "Грузоперевозка Москва (Люблино) - Махачкала",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Люблино) - Махачкала ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 14.8,
+          "volTo": 1.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 14.4,
+          "volTo": 5.01,
+          "pricePerM3": 3600.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 14.0,
+          "volTo": 10.01,
+          "pricePerM3": 3500.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 13.6,
+          "volTo": 20.01,
+          "pricePerM3": 3400.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 13.2,
+          "volTo": 80.01,
+          "pricePerM3": 3300.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E95C83CD83D",
+      "routeName": "Москва (Люблино) - Ростов-на-Дону",
+      "fromPoint": "B095CE3A9686695311F175625B602ABA",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B03D8D72EECD083711F1028C56550259",
+      "serviceName": "Грузоперевозка Москва (Люблино)-Ростов-на-Дону",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Люблино)-Ростов-на-Дону ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 14.4,
+          "volTo": 1.01,
+          "pricePerM3": 3600.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 14.0,
+          "volTo": 5.01,
+          "pricePerM3": 3500.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 13.6,
+          "volTo": 10.01,
+          "pricePerM3": 3400.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 13.2,
+          "volTo": 20.01,
+          "pricePerM3": 3300.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 12.8,
+          "volTo": 80.01,
+          "pricePerM3": 3200.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E95E8B306D1",
+      "routeName": "Москва (Люблино) - Пятигорск",
+      "fromPoint": "B095CE3A9686695311F175625B602ABA",
+      "toPoint": "B04282C4B76A228B11F10E95055946AD",
+      "serviceId": "B03D8D72EECD083711F1028CAF16A300",
+      "serviceName": "Грузоперевозка Москва (Люблино) - Пятигорск",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Люблино) - Пятигорск ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 14.4,
+          "volTo": 1.01,
+          "pricePerM3": 3600.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 14.0,
+          "volTo": 5.01,
+          "pricePerM3": 3500.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 13.6,
+          "volTo": 10.01,
+          "pricePerM3": 3400.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 13.2,
+          "volTo": 20.01,
+          "pricePerM3": 3300.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 12.8,
+          "volTo": 80.01,
+          "pricePerM3": 3200.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E960B4DA878",
+      "routeName": "Москва (Люблино) - Краснодар",
+      "fromPoint": "B095CE3A9686695311F175625B602ABA",
+      "toPoint": "B04282C4B76A228B11F10E94FECD7675",
+      "serviceId": "B03D8D72EECD083711F1028CB9860B20",
+      "serviceName": "Грузоперевозка Москва (Люблино) - Краснодар",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Люблино) - Краснодар ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 20.4,
+          "volTo": 1.01,
+          "pricePerM3": 5100.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 20.0,
+          "volTo": 5.01,
+          "pricePerM3": 5000.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 19.6,
+          "volTo": 10.01,
+          "pricePerM3": 4900.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 19.2,
+          "volTo": 20.01,
+          "pricePerM3": 4800.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 18.8,
+          "volTo": 80.01,
+          "pricePerM3": 4700.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E96395A5CD8",
+      "routeName": "Москва (Южные Ворота) - Краснодар",
+      "fromPoint": "B095CE3A9686695311F1756287B89050",
+      "toPoint": "B04282C4B76A228B11F10E94FECD7675",
+      "serviceId": "B03D8D72EECD083711F1028CCF284D82",
+      "serviceName": "Грузоперевозка Москва(Южные Ворота)-Краснодар",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва(Южные Ворота)-Краснодар ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 22.4,
+          "volTo": 1.01,
+          "pricePerM3": 5600.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 22.0,
+          "volTo": 5.01,
+          "pricePerM3": 5500.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 21.6,
+          "volTo": 10.01,
+          "pricePerM3": 5400.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 21.2,
+          "volTo": 20.01,
+          "pricePerM3": 5300.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 20.8,
+          "volTo": 80.01,
+          "pricePerM3": 5200.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E9652985DFE",
+      "routeName": "Москва (Южные Ворота) - Хасавюрт",
+      "fromPoint": "B095CE3A9686695311F1756287B89050",
+      "toPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "serviceId": "B03D8D72EECD083711F1028C03C092E3",
+      "serviceName": "Грузоперевозка Москва(Южные Ворота) - Хасавюрт",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": " Москва(Южные Ворота) - Хасавюрт ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 16.0,
+          "volTo": 1.01,
+          "pricePerM3": 4000.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 15.6,
+          "volTo": 5.01,
+          "pricePerM3": 3900.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 15.2,
+          "volTo": 10.01,
+          "pricePerM3": 3800.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 14.8,
+          "volTo": 20.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 14.4,
+          "volTo": 80.01,
+          "pricePerM3": 3600.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E966423C009",
+      "routeName": "Москва (Южные Ворота) - Ростов-на-Дону",
+      "fromPoint": "B095CE3A9686695311F1756287B89050",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B03D8D72EECD083711F1028C2CEFEADF",
+      "serviceName": "Грузоперевозка Москва(Южные Ворота)-Ростов-на-Дону",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва(Южные Ворота)-Ростов-на-Дону ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 16.0,
+          "volTo": 1.01,
+          "pricePerM3": 4000.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 15.6,
+          "volTo": 5.01,
+          "pricePerM3": 3900.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 15.2,
+          "volTo": 10.01,
+          "pricePerM3": 3800.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 14.8,
+          "volTo": 20.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 14.4,
+          "volTo": 80.01,
+          "pricePerM3": 3600.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E9674586BC9",
+      "routeName": "Москва (Южные Ворота) - Пятигорск",
+      "fromPoint": "B095CE3A9686695311F1756287B89050",
+      "toPoint": "B04282C4B76A228B11F10E95055946AD",
+      "serviceId": "B03D8D72EECD083711F1028CC4E61C6F",
+      "serviceName": "Грузоперевозка Москва(Южные Ворота)-Пятигорск",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва(Южные Ворота)-Пятигорск ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 16.0,
+          "volTo": 1.01,
+          "pricePerM3": 4000.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 15.6,
+          "volTo": 5.01,
+          "pricePerM3": 3900.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 15.2,
+          "volTo": 10.01,
+          "pricePerM3": 3800.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 14.8,
+          "volTo": 20.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 14.4,
+          "volTo": 80.01,
+          "pricePerM3": 3600.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E968198243F",
+      "routeName": "Москва (Южные Ворота) - Махачкала",
+      "fromPoint": "B095CE3A9686695311F1756287B89050",
+      "toPoint": "B03D8D72EECD083711F103368EE81629",
+      "serviceId": "B03D8D72EECD083711F1028C0DF2471D",
+      "serviceName": "Грузоперевозка Москва(Южные Ворота) - Махачкала",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": " Москва(Южные Ворота) - Махачкала ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 16.0,
+          "volTo": 1.01,
+          "pricePerM3": 4000.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 15.6,
+          "volTo": 5.01,
+          "pricePerM3": 3900.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 15.2,
+          "volTo": 10.01,
+          "pricePerM3": 3800.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 14.8,
+          "volTo": 20.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 14.4,
+          "volTo": 80.01,
+          "pricePerM3": 3600.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E96933F5ED5",
+      "routeName": "Москва (Южные Ворота) - Грозный",
+      "fromPoint": "B095CE3A9686695311F1756287B89050",
+      "toPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "serviceId": "B03D8D72EECD083711F1028C1B10E68C",
+      "serviceName": "Грузоперевозка Москва(Южные Ворота) - Грозный",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": " Москва(Южные Ворота) - Грозный ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 16.8,
+          "volTo": 1.01,
+          "pricePerM3": 4200.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 16.4,
+          "volTo": 5.01,
+          "pricePerM3": 4100.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 16.0,
+          "volTo": 10.01,
+          "pricePerM3": 4000.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 15.6,
+          "volTo": 20.01,
+          "pricePerM3": 3900.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 15.2,
+          "volTo": 80.01,
+          "pricePerM3": 3800.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E96EC94DF77",
+      "routeName": "Грозный - Москва",
+      "fromPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "toPoint": "B03D8D72EECD083711F103368468D525",
+      "serviceId": "B03D8D72EECD083711F1028B0D9462C0",
+      "serviceName": "Грузоперевозка Грозный - Москва",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Грозный - Москва ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 20000.01,
+          "pricePerKg": 12.0,
+          "volTo": 80.01,
+          "pricePerM3": 3000.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E9704E2F490",
+      "routeName": "Грозный - Ростов-на-Дону",
+      "fromPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B03D8D72EECD083711F1028C8C69356B",
+      "serviceName": "Грузоперевозка Грозный  - Ростов-на-Дону",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Грозный  - Ростов-на-Дону ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 8.4,
+          "volTo": 1.01,
+          "pricePerM3": 2100.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 8.0,
+          "volTo": 5.01,
+          "pricePerM3": 2000.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 7.6,
+          "volTo": 10.01,
+          "pricePerM3": 1900.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 7.2,
+          "volTo": 20.01,
+          "pricePerM3": 1800.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 6.8,
+          "volTo": 80.01,
+          "pricePerM3": 1700.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E9710AD5871",
+      "routeName": "Грозный - Хасавюрт",
+      "fromPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "toPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "serviceId": "B03D8D72EECD083711F1028ABD1989DF",
+      "serviceName": "Грузоперевозка Грозный - Хасавюрт",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 300.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Грозный - Хасавюрт ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 6.0,
+          "volTo": 1.01,
+          "pricePerM3": 1500.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 5.8,
+          "volTo": 5.01,
+          "pricePerM3": 1450.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 5.6,
+          "volTo": 10.01,
+          "pricePerM3": 1400.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 5.4,
+          "volTo": 20.01,
+          "pricePerM3": 1350.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 5.2,
+          "volTo": 80.01,
+          "pricePerM3": 1300.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E9732809079",
+      "routeName": "Грозный - Махачкала",
+      "fromPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "toPoint": "B03D8D72EECD083711F103368EE81629",
+      "serviceId": "B03D8D72EECD083711F1028AB2FB3A4D",
+      "serviceName": "Грузоперевозка Грозный - Махачкала",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Грозный - Махачкала ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 6.8,
+          "volTo": 1.01,
+          "pricePerM3": 1700.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 6.6,
+          "volTo": 5.01,
+          "pricePerM3": 1650.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 6.4,
+          "volTo": 10.01,
+          "pricePerM3": 1600.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 6.2,
+          "volTo": 20.01,
+          "pricePerM3": 1550.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 6.0,
+          "volTo": 80.01,
+          "pricePerM3": 1500.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E974F30ECBA",
+      "routeName": "Грозный - Донецк",
+      "fromPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "toPoint": "B04282C4B76A228B11F10E94EE751211",
+      "serviceId": "B03D8D72EECD083711F1028BA9C5A248",
+      "serviceName": "Грузоперевозка Грозный  - Донецк",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Грозный  - Донецк ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 17.6,
+          "volTo": 1.01,
+          "pricePerM3": 4400.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 17.2,
+          "volTo": 5.01,
+          "pricePerM3": 4300.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 16.8,
+          "volTo": 10.01,
+          "pricePerM3": 4200.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 16.6,
+          "volTo": 20.01,
+          "pricePerM3": 4150.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 16.4,
+          "volTo": 80.01,
+          "pricePerM3": 4100.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E975E26415F",
+      "routeName": "Грозный - Луганск",
+      "fromPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "toPoint": "B04282C4B76A228B11F10E94F6A7A39B",
+      "serviceId": "B03D8D72EECD083711F1028B9C39B0C8",
+      "serviceName": "Грузоперевозка Грозный  - Луганск",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Грозный  - Луганск ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 18.4,
+          "volTo": 1.01,
+          "pricePerM3": 4600.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 18.0,
+          "volTo": 5.01,
+          "pricePerM3": 4500.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 17.6,
+          "volTo": 10.01,
+          "pricePerM3": 4400.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 17.2,
+          "volTo": 20.01,
+          "pricePerM3": 4300.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 16.8,
+          "volTo": 80.01,
+          "pricePerM3": 4200.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E978F98D0F8",
+      "routeName": "Махачкала - Грозный",
+      "fromPoint": "B03D8D72EECD083711F103368EE81629",
+      "toPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "serviceId": "B03D8D72EECD083711F1028ACF156C94",
+      "serviceName": "Грузоперевозка Махачкала - Грозный",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Махачкала - Грозный ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 6.8,
+          "volTo": 1.01,
+          "pricePerM3": 1700.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 6.6,
+          "volTo": 5.01,
+          "pricePerM3": 1650.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 6.4,
+          "volTo": 10.01,
+          "pricePerM3": 1600.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 6.2,
+          "volTo": 20.01,
+          "pricePerM3": 1550.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 6.0,
+          "volTo": 80.01,
+          "pricePerM3": 1500.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E979ED9A230",
+      "routeName": "Махачкала - Хасавюрт",
+      "fromPoint": "B03D8D72EECD083711F103368EE81629",
+      "toPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "serviceId": "B03D8D72EECD083711F1028AD939DE75",
+      "serviceName": "Грузоперевозка Махачкала - Хасавюрт",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 300.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Махачкала - Хасавюрт ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 6.0,
+          "volTo": 1.01,
+          "pricePerM3": 1500.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 5.8,
+          "volTo": 5.01,
+          "pricePerM3": 1450.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 5.6,
+          "volTo": 10.01,
+          "pricePerM3": 1400.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 5.4,
+          "volTo": 20.01,
+          "pricePerM3": 1350.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 5.2,
+          "volTo": 80.01,
+          "pricePerM3": 1300.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E97AE6FFAE5",
+      "routeName": "Махачкала - Ростов-на-Дону",
+      "fromPoint": "B03D8D72EECD083711F103368EE81629",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B03D8D72EECD083711F1028C7DFDE0F5",
+      "serviceName": "Грузоперевозка Махачкала - Ростов-на-Дону",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Махачкала - Ростов-на-Дону ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 8.4,
+          "volTo": 1.01,
+          "pricePerM3": 2100.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 8.0,
+          "volTo": 5.01,
+          "pricePerM3": 2000.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 7.6,
+          "volTo": 10.01,
+          "pricePerM3": 1900.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 7.2,
+          "volTo": 20.01,
+          "pricePerM3": 1800.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 6.8,
+          "volTo": 80.01,
+          "pricePerM3": 1700.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E97BC6DBB05",
+      "routeName": "Махачкала - Москва",
+      "fromPoint": "B03D8D72EECD083711F103368EE81629",
+      "toPoint": "B03D8D72EECD083711F103368468D525",
+      "serviceId": "B03D8D72EECD083711F1028B25639F04",
+      "serviceName": "Грузоперевозка Махачкала - Москва",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Махачкала - Москва ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 20000.01,
+          "pricePerKg": 12.0,
+          "volTo": 80.01,
+          "pricePerM3": 3000.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E97C8A72048",
+      "routeName": "Махачкала - Донецк",
+      "fromPoint": "B03D8D72EECD083711F103368EE81629",
+      "toPoint": "B04282C4B76A228B11F10E94EE751211",
+      "serviceId": "B03D8D72EECD083711F1028BF781F47F",
+      "serviceName": "Грузоперевозка Махачкала - Донецк",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Махачкала - Донецк ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 18.0,
+          "volTo": 1.01,
+          "pricePerM3": 4500.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 17.8,
+          "volTo": 5.01,
+          "pricePerM3": 4450.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 17.2,
+          "volTo": 10.01,
+          "pricePerM3": 4300.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 16.8,
+          "volTo": 20.01,
+          "pricePerM3": 4200.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 16.4,
+          "volTo": 80.01,
+          "pricePerM3": 4100.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E97D117465F",
+      "routeName": "Махачкала - Луганск",
+      "fromPoint": "B03D8D72EECD083711F103368EE81629",
+      "toPoint": "B04282C4B76A228B11F10E94F6A7A39B",
+      "serviceId": "B03D8D72EECD083711F1028BE88F317B",
+      "serviceName": "Грузоперевозка Махачкала - Луганск",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Махачкала - Луганск ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 18.6,
+          "volTo": 1.01,
+          "pricePerM3": 4650.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 18.2,
+          "volTo": 5.01,
+          "pricePerM3": 4550.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 17.6,
+          "volTo": 10.01,
+          "pricePerM3": 4400.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 17.2,
+          "volTo": 20.01,
+          "pricePerM3": 4300.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 16.8,
+          "volTo": 80.01,
+          "pricePerM3": 4200.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E97E74D3CAD",
+      "routeName": "Хасавюрт - Грозный",
+      "fromPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "toPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "serviceId": "B03D8D72EECD083711F1028AE28D6407",
+      "serviceName": "Грузоперевозка Хасавюрт - Грозный",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 300.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Хасавюрт - Грозный ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 6.0,
+          "volTo": 1.01,
+          "pricePerM3": 1500.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 5.8,
+          "volTo": 5.01,
+          "pricePerM3": 1450.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 5.6,
+          "volTo": 10.01,
+          "pricePerM3": 1400.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 5.4,
+          "volTo": 20.01,
+          "pricePerM3": 1350.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 5.2,
+          "volTo": 80.01,
+          "pricePerM3": 1300.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E97F87EF9E7",
+      "routeName": "Хасавюрт - Махачкала",
+      "fromPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "toPoint": "B03D8D72EECD083711F103368EE81629",
+      "serviceId": "B03D8D72EECD083711F1028AF6439D4F",
+      "serviceName": "Грузоперевозка Хасавюрт - Махачкала",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 300.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Хасавюрт - Махачкала ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 6.0,
+          "volTo": 1.01,
+          "pricePerM3": 1500.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 5.8,
+          "volTo": 5.01,
+          "pricePerM3": 1450.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 5.6,
+          "volTo": 10.01,
+          "pricePerM3": 1400.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 5.4,
+          "volTo": 20.01,
+          "pricePerM3": 1350.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 5.2,
+          "volTo": 80.01,
+          "pricePerM3": 1300.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E9807CA2F74",
+      "routeName": "Хасавюрт - Москва",
+      "fromPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "toPoint": "B03D8D72EECD083711F103368468D525",
+      "serviceId": "B03D8D72EECD083711F1028AFF1706B5",
+      "serviceName": "Грузоперевозка Хасавюрт - Москва",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Хасавюрт - Москва ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 20000.01,
+          "pricePerKg": 12.0,
+          "volTo": 80.01,
+          "pricePerM3": 3000.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E9813D8D532",
+      "routeName": "Хасавюрт - Ростов-на-Дону",
+      "fromPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B03D8D72EECD083711F1028C9BBEA52B",
+      "serviceName": "Грузоперевозка Хасавюрт - Ростов-на-Дону",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Хасавюрт - Ростов-на-Дону ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 8.4,
+          "volTo": 1.01,
+          "pricePerM3": 2100.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 8.0,
+          "volTo": 5.01,
+          "pricePerM3": 2000.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 7.6,
+          "volTo": 10.01,
+          "pricePerM3": 1900.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 7.2,
+          "volTo": 20.01,
+          "pricePerM3": 1800.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 6.8,
+          "volTo": 80.01,
+          "pricePerM3": 1700.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E9825DE03BC",
+      "routeName": "Хасавюрт - Донецк",
+      "fromPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "toPoint": "B04282C4B76A228B11F10E94EE751211",
+      "serviceId": "B03D8D72EECD083711F1028BD94D6818",
+      "serviceName": "Грузоперевозка Хасавюрт - Донецк",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Хасавюрт  - Донецк ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 17.6,
+          "volTo": 1.01,
+          "pricePerM3": 4400.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 17.2,
+          "volTo": 5.01,
+          "pricePerM3": 4300.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 17.0,
+          "volTo": 10.01,
+          "pricePerM3": 4250.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 16.8,
+          "volTo": 20.01,
+          "pricePerM3": 4200.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 16.4,
+          "volTo": 80.01,
+          "pricePerM3": 4100.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E982EE6C2A2",
+      "routeName": "Москва - Казань",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B0A3C7123B118B1711F1899406AF87BF",
+      "serviceId": "B0A3C7123B118B1711F189934236AFBB",
+      "serviceName": "Грузоперевозка Москва - Казань",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E986428B682",
+      "routeName": "Ростов-на-Дону - Москва",
+      "fromPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "toPoint": "B03D8D72EECD083711F103368468D525",
+      "serviceId": "B03D8D72EECD083711F1028B6DF6ECF1",
+      "serviceName": "Грузоперевозка Ростов-на-Дону - Москва",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Ростов-на-Дону - Москва ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 11.6,
+          "volTo": 1.01,
+          "pricePerM3": 2900.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 11.2,
+          "volTo": 5.01,
+          "pricePerM3": 2800.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 10.8,
+          "volTo": 10.01,
+          "pricePerM3": 2700.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 10.4,
+          "volTo": 20.01,
+          "pricePerM3": 2600.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 10.0,
+          "volTo": 80.01,
+          "pricePerM3": 2500.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E986FD93F49",
+      "routeName": "Ростов-на-Дону - Махачкала",
+      "fromPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "toPoint": "B03D8D72EECD083711F103368EE81629",
+      "serviceId": "B03D8D72EECD083711F1028B4564E9F6",
+      "serviceName": "Грузоперевозка Ростов-на-Дону - Махачкала",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Ростов-на-Дону - Махачкала ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 9.2,
+          "volTo": 1.01,
+          "pricePerM3": 2300.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 8.8,
+          "volTo": 5.01,
+          "pricePerM3": 2200.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 8.4,
+          "volTo": 10.01,
+          "pricePerM3": 2100.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 8.0,
+          "volTo": 20.01,
+          "pricePerM3": 2000.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 7.6,
+          "volTo": 80.01,
+          "pricePerM3": 1900.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E987C2AA1DC",
+      "routeName": "Ростов-на-Дону - Хасавюрт",
+      "fromPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "toPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "serviceId": "B03D8D72EECD083711F1028B3CE16AB5",
+      "serviceName": "Грузоперевозка Ростов-на-Дону - Хасавюрт",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Ростов-на-Дону - Хасавюрт ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 9.2,
+          "volTo": 1.01,
+          "pricePerM3": 2300.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 8.8,
+          "volTo": 5.01,
+          "pricePerM3": 2200.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 8.4,
+          "volTo": 10.01,
+          "pricePerM3": 2100.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 8.0,
+          "volTo": 20.01,
+          "pricePerM3": 2000.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 7.6,
+          "volTo": 80.01,
+          "pricePerM3": 1900.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E98934AA94A",
+      "routeName": "Ростов-на-Дону - Грозный",
+      "fromPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "toPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "serviceId": "B03D8D72EECD083711F1028B4EF39E6B",
+      "serviceName": "Грузоперевозка Ростов-на-Дону - Грозный",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Ростов-на-Дону - Грозный ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 9.2,
+          "volTo": 1.01,
+          "pricePerM3": 2300.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 8.8,
+          "volTo": 5.01,
+          "pricePerM3": 2200.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 8.4,
+          "volTo": 10.01,
+          "pricePerM3": 2100.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 8.0,
+          "volTo": 20.01,
+          "pricePerM3": 2000.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 7.6,
+          "volTo": 80.01,
+          "pricePerM3": 1900.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E98A11D7F6E",
+      "routeName": "Ростов-на-Дону - Донецк",
+      "fromPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "toPoint": "B04282C4B76A228B11F10E94EE751211",
+      "serviceId": "B03D8D72EECD083711F1028B843688DC",
+      "serviceName": "Грузоперевозка Ростов-на-Дону - Донецк",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Ростов-на-Дону - Донецк ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 13.6,
+          "volTo": 1.01,
+          "pricePerM3": 3400.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 12.8,
+          "volTo": 5.01,
+          "pricePerM3": 3200.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 12.6,
+          "volTo": 10.01,
+          "pricePerM3": 3150.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 12.4,
+          "volTo": 20.01,
+          "pricePerM3": 3100.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 11.2,
+          "volTo": 80.01,
+          "pricePerM3": 2800.0
+        }
+      ]
+    },
+    {
+      "routeId": "B04282C4B76A228B11F10E98AD4C802E",
+      "routeName": "Ростов-на-Дону - Луганск",
+      "fromPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "toPoint": "B04282C4B76A228B11F10E94F6A7A39B",
+      "serviceId": "B03D8D72EECD083711F1028B915DA10C",
+      "serviceName": "Грузоперевозка Ростов-на-Дону - Луганск",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Ростов-на-Дону - Луганск ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 14.0,
+          "volTo": 1.01,
+          "pricePerM3": 3500.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 13.2,
+          "volTo": 5.01,
+          "pricePerM3": 3300.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 12.8,
+          "volTo": 10.01,
+          "pricePerM3": 3200.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 12.4,
+          "volTo": 20.01,
+          "pricePerM3": 3100.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 12.0,
+          "volTo": 80.01,
+          "pricePerM3": 3000.0
+        }
+      ]
+    },
+    {
+      "routeId": "B093D32D392F77DC11F173A2BCC3C400",
+      "routeName": "Москва (Садовод) - Грозный",
+      "fromPoint": "B095CE3A9686695311F1756290B413E0",
+      "toPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "serviceId": "B093D32D392F77DC11F173A2EC7AE165",
+      "serviceName": "Грузоперевозка Москва (Садовод) - Грозный",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 700.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Садовод) - Грозный ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 16.4,
+          "volTo": 1.01,
+          "pricePerM3": 4100.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 16.0,
+          "volTo": 5.01,
+          "pricePerM3": 4000.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 15.6,
+          "volTo": 10.01,
+          "pricePerM3": 3900.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 15.2,
+          "volTo": 20.01,
+          "pricePerM3": 3800.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 14.8,
+          "volTo": 80.01,
+          "pricePerM3": 3700.0
+        }
+      ]
+    },
+    {
+      "routeId": "B093D32D392F77DC11F173A307876602",
+      "routeName": "Москва (Садовод) - Хасавюрт",
+      "fromPoint": "B095CE3A9686695311F1756290B413E0",
+      "toPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "serviceId": "B093D32D392F77DC11F173A306326766",
+      "serviceName": "Грузоперевозка Москва (Садовод) - Хасавюрт",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 700.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Садовод) - Хасавюрт ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 15.6,
+          "volTo": 1.01,
+          "pricePerM3": 3900.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 15.2,
+          "volTo": 5.01,
+          "pricePerM3": 3800.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 14.8,
+          "volTo": 10.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 14.4,
+          "volTo": 20.01,
+          "pricePerM3": 3600.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 14.0,
+          "volTo": 80.01,
+          "pricePerM3": 3500.0
+        }
+      ]
+    },
+    {
+      "routeId": "B093D32D392F77DC11F173A3197A7DB9",
+      "routeName": "Москва (Садовод) - Махачкала",
+      "fromPoint": "B095CE3A9686695311F1756290B413E0",
+      "toPoint": "B03D8D72EECD083711F103368EE81629",
+      "serviceId": "B093D32D392F77DC11F173A3197A7DA5",
+      "serviceName": "Грузоперевозка Москва (Садовод) - Махачкала",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 700.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Садовод) - Махачкала ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 15.6,
+          "volTo": 1.01,
+          "pricePerM3": 3900.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 15.2,
+          "volTo": 5.01,
+          "pricePerM3": 3800.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 14.8,
+          "volTo": 10.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 14.4,
+          "volTo": 20.01,
+          "pricePerM3": 3600.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 14.0,
+          "volTo": 80.01,
+          "pricePerM3": 3500.0
+        }
+      ]
+    },
+    {
+      "routeId": "B093D32D392F77DC11F173A3304D9586",
+      "routeName": "Москва (Садовод) - Пятигорск",
+      "fromPoint": "B095CE3A9686695311F1756290B413E0",
+      "toPoint": "B04282C4B76A228B11F10E95055946AD",
+      "serviceId": "B093D32D392F77DC11F173A32AE7E431",
+      "serviceName": "Грузоперевозка Москва (Садовод) - Пятигорск",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 700.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Садовод) - Пятигорск ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 15.2,
+          "volTo": 1.01,
+          "pricePerM3": 3800.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 14.8,
+          "volTo": 5.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 14.4,
+          "volTo": 10.01,
+          "pricePerM3": 3600.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 14.0,
+          "volTo": 20.01,
+          "pricePerM3": 3500.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 13.6,
+          "volTo": 80.01,
+          "pricePerM3": 3400.0
+        }
+      ]
+    },
+    {
+      "routeId": "B093D32D392F77DC11F173A357ED2AE3",
+      "routeName": "Москва (Садовод) - Ростов-на-Дону",
+      "fromPoint": "B095CE3A9686695311F1756290B413E0",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B093D32D392F77DC11F173A354CC0B39",
+      "serviceName": "Грузоперевозка Москва (Садовод) - Ростов-на-Дону",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 700.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Москва (Садовод) - Ростов-на-Дону ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 15.2,
+          "volTo": 1.01,
+          "pricePerM3": 3800.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 14.8,
+          "volTo": 5.01,
+          "pricePerM3": 3700.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 14.4,
+          "volTo": 10.01,
+          "pricePerM3": 3600.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 14.0,
+          "volTo": 20.01,
+          "pricePerM3": 3500.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 13.6,
+          "volTo": 80.01,
+          "pricePerM3": 3400.0
+        }
+      ]
+    },
+    {
+      "routeId": "B094B9771445B54311F17483CA66B225",
+      "routeName": "Хасавюрт - Пятигорск",
+      "fromPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "toPoint": "B04282C4B76A228B11F10E95055946AD",
+      "serviceId": "B094B9771445B54311F17483AFD49960",
+      "serviceName": "Грузоперевозка Хасавюрт - Пятигорск",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B094B9771445B54311F17483F3C84C46",
+      "routeName": "Ростов-на-Дону - Пятигорск",
+      "fromPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "toPoint": "B04282C4B76A228B11F10E95055946AD",
+      "serviceId": "B094B9771445B54311F17483E87E20FD",
+      "serviceName": "Грузоперевозка Ростов-на-Дону - Пятигорск",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 300.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Ростов-на-Дону - Пятигорск ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 9.2,
+          "volTo": 1.01,
+          "pricePerM3": 2300.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 8.8,
+          "volTo": 5.01,
+          "pricePerM3": 2200.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 8.4,
+          "volTo": 10.01,
+          "pricePerM3": 2100.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 8.0,
+          "volTo": 20.01,
+          "pricePerM3": 2000.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 7.6,
+          "volTo": 80.01,
+          "pricePerM3": 1900.0
+        }
+      ]
+    },
+    {
+      "routeId": "B094B9771445B54311F17484127BAB64",
+      "routeName": "Махачкала - Пятигорск",
+      "fromPoint": "B03D8D72EECD083711F103368EE81629",
+      "toPoint": "B04282C4B76A228B11F10E95055946AD",
+      "serviceId": "B094B9771445B54311F174840963368A",
+      "serviceName": "Грузоперевозка Махачкала - Пятигорск",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B094B9771445B54311F1748435D1055B",
+      "routeName": "Грозный - Пятигорск",
+      "fromPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "toPoint": "B04282C4B76A228B11F10E95055946AD",
+      "serviceId": "B094B9771445B54311F1748428F6AACD",
+      "serviceName": "Грузоперевозка Грозный - Пятигорск",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B094B9771445B54311F174846BB350F2",
+      "routeName": "Пятигорск - Грозный",
+      "fromPoint": "B04282C4B76A228B11F10E95055946AD",
+      "toPoint": "B03E8B9715DB150811F10B20B3A73A4B",
+      "serviceId": "B094B9771445B54311F1748462BE43ED",
+      "serviceName": "Грузоперевозка Пятигорск - Грозный",
+      "period": "2026-02-20T00:00:00",
+      "density": 250.0,
+      "minPrice": 300.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Пятигорск - Грозный ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 7.2,
+          "volTo": 1.01,
+          "pricePerM3": 1800.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 6.8,
+          "volTo": 5.01,
+          "pricePerM3": 1700.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 6.4,
+          "volTo": 10.01,
+          "pricePerM3": 1600.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 6.0,
+          "volTo": 20.01,
+          "pricePerM3": 1500.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 5.6,
+          "volTo": 80.01,
+          "pricePerM3": 1400.0
+        }
+      ]
+    },
+    {
+      "routeId": "B094B9771445B54311F1748480927AB5",
+      "routeName": "Пятигорск - Хасавюрт",
+      "fromPoint": "B04282C4B76A228B11F10E95055946AD",
+      "toPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "serviceId": "B094B9771445B54311F174847D6FC056",
+      "serviceName": "Грузоперевозка Пятигорск - Хасавюрт",
+      "period": "2026-02-20T00:00:00",
+      "density": 250.0,
+      "minPrice": 300.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Пятигорск - Хасавюрт ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 7.2,
+          "volTo": 1.01,
+          "pricePerM3": 1800.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 6.8,
+          "volTo": 5.01,
+          "pricePerM3": 1700.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 6.4,
+          "volTo": 10.01,
+          "pricePerM3": 1600.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 6.0,
+          "volTo": 20.01,
+          "pricePerM3": 1500.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 5.6,
+          "volTo": 80.01,
+          "pricePerM3": 1400.0
+        }
+      ]
+    },
+    {
+      "routeId": "B094B9771445B54311F17484954B6483",
+      "routeName": "Пятигорск - Махачкала",
+      "fromPoint": "B04282C4B76A228B11F10E95055946AD",
+      "toPoint": "B03D8D72EECD083711F103368EE81629",
+      "serviceId": "B094B9771445B54311F174848FA50753",
+      "serviceName": "Грузоперевозка Пятигорск - Махачкала",
+      "period": "2026-02-20T00:00:00",
+      "density": 250.0,
+      "minPrice": 300.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Пятигорск - Махачкала ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 7.2,
+          "volTo": 1.01,
+          "pricePerM3": 1800.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 6.8,
+          "volTo": 5.01,
+          "pricePerM3": 1700.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 6.4,
+          "volTo": 10.01,
+          "pricePerM3": 1600.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 6.0,
+          "volTo": 20.01,
+          "pricePerM3": 1500.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 5.6,
+          "volTo": 80.01,
+          "pricePerM3": 1400.0
+        }
+      ]
+    },
+    {
+      "routeId": "B094B9771445B54311F17484B307F60D",
+      "routeName": "Пятигорск - Ростов-на-Дону",
+      "fromPoint": "B04282C4B76A228B11F10E95055946AD",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B094B9771445B54311F17484A9191895",
+      "serviceName": "Грузоперевозка Пятигорск - Ростов-на-Дону",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B094B9771445B54311F17484C506FF80",
+      "routeName": "Пятигорск - Москва",
+      "fromPoint": "B04282C4B76A228B11F10E95055946AD",
+      "toPoint": "B03D8D72EECD083711F103368468D525",
+      "serviceId": "B094B9771445B54311F17484C13B69B1",
+      "serviceName": "Грузоперевозка Пятигорск - Москва",
+      "period": "2026-02-20T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Пятигорск - Москва ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 20000.01,
+          "pricePerKg": 12.0,
+          "volTo": 80.01,
+          "pricePerM3": 3000.0
+        }
+      ]
+    },
+    {
+      "routeId": "B095CE3A9686695311F1757D5890A27E",
+      "routeName": "Москва - Краснодар",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B04282C4B76A228B11F10E94FECD7675",
+      "serviceId": "B095CE3A9686695311F1757D4DCB3044",
+      "serviceName": "Грузоперевозка Москва - Краснодар",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B096CE3A9686695311F1793DAFC0588A",
+      "routeName": "Ростов-на-Дону - Краснодар",
+      "fromPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "toPoint": "B04282C4B76A228B11F10E94FECD7675",
+      "serviceId": "B096CE3A9686695311F1793DA9091EC7",
+      "serviceName": "Грузоперевозка Ростов-на-Дону - Краснодар",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B096CE3A9686695311F1793DD097F8DE",
+      "routeName": "Москва - Тольяти",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B096CE3A9686695311F1793D60AF0EB8",
+      "serviceId": "B096CE3A9686695311F1793DC8E80482",
+      "serviceName": "Грузоперевозка Москва - Тольяти",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B096CE3A9686695311F1793E07C5C7C0",
+      "routeName": "Москва - Нижний Новгород",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B096CE3A9686695311F1793D7BD6D24D",
+      "serviceId": "B096CE3A9686695311F1793DDF41B2AE",
+      "serviceName": "Грузоперевозка Москва - Нижний Новгород",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B098B2334C81390E11F179FF8E574937",
+      "routeName": "Москва - Новосибирск",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B098B2334C81390E11F179FF4FC3C671",
+      "serviceId": "B098B2334C81390E11F179FF858670DF",
+      "serviceName": "Грузоперевозка Москва - Новосибирск",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B098B2334C81390E11F179FFB4AB5BDD",
+      "routeName": "Краснодар- Ростов-на-Дону ",
+      "fromPoint": "B04282C4B76A228B11F10E94FECD7675",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B098B2334C81390E11F179FFA9130710",
+      "serviceName": "Грузоперевозка Краснодар- Ростов-на-Дону ",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B098B2334C81390E11F179FFDE9A05AB",
+      "routeName": "Москва - Сочи",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B098B2334C81390E11F179FF67C18D75",
+      "serviceId": "B098B2334C81390E11F179FFD09AAC31",
+      "serviceName": "Грузоперевозка Москва - Сочи",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B098B2334C81390E11F179FFF97740A2",
+      "routeName": "Ростов-на-Дону - Сочи",
+      "fromPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "toPoint": "B098B2334C81390E11F179FF67C18D75",
+      "serviceId": "B098B2334C81390E11F179FFF60E9AC7",
+      "serviceName": "Грузоперевозка Ростов-на-Дону - Сочи",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B099A36296F5D35011F17AA924AED0F7",
+      "routeName": "Москва - Москва ",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B03D8D72EECD083711F103368468D525",
+      "serviceId": "00000000000000000000000000000000",
+      "serviceName": null,
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B0A2BF92085BB3D211F185B9C064F162",
+      "routeName": "Ростов-на-Дону - Ростов-на-Дону",
+      "fromPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B0E2A1643CFBD78111F1CC7129D366F1",
+      "serviceName": "Грузоперевозка Ростов-на-Дону - Ростов-на-Дону",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B0A3C7123B118B1711F189938F550C90",
+      "routeName": "Хасавюрт - Луганск",
+      "fromPoint": "B03E8B9715DB150811F10B1E86CF968B",
+      "toPoint": "B04282C4B76A228B11F10E94F6A7A39B",
+      "serviceId": "B03D8D72EECD083711F1028BC9F3774F",
+      "serviceName": "Грузоперевозка Хасавюрт - Луганск",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 1000.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Хасавюрт - Луганск ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 18.0,
+          "volTo": 1.01,
+          "pricePerM3": 4500.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 17.6,
+          "volTo": 5.01,
+          "pricePerM3": 4400.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 17.4,
+          "volTo": 10.01,
+          "pricePerM3": 4350.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 17.2,
+          "volTo": 20.01,
+          "pricePerM3": 4300.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 16.8,
+          "volTo": 80.01,
+          "pricePerM3": 4200.0
+        }
+      ]
+    },
+    {
+      "routeId": "B0A5C2952D2EF13A11F18E6B98BEBF2A",
+      "routeName": "Махачкала - Махачкала",
+      "fromPoint": "B03D8D72EECD083711F103368EE81629",
+      "toPoint": "B03D8D72EECD083711F103368EE81629",
+      "serviceId": "B0A5C2952D2EF13A11F18E6B93ADE4A0",
+      "serviceName": "Грузоперевозка Махачкала - Махачкала",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B0D6ACAFD84EABEE11F1B7340CD12E27",
+      "routeName": "Донецк - Ростов-на-Дону",
+      "fromPoint": "B04282C4B76A228B11F10E94EE751211",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B03D8D72EECD083711F1028C8C69356B",
+      "serviceName": "Грузоперевозка Грозный  - Ростов-на-Дону",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Грозный  - Ростов-на-Дону ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 8.4,
+          "volTo": 1.01,
+          "pricePerM3": 2100.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 8.0,
+          "volTo": 5.01,
+          "pricePerM3": 2000.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 7.6,
+          "volTo": 10.01,
+          "pricePerM3": 1900.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 7.2,
+          "volTo": 20.01,
+          "pricePerM3": 1800.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 6.8,
+          "volTo": 80.01,
+          "pricePerM3": 1700.0
+        }
+      ]
+    },
+    {
+      "routeId": "B0D6ACAFD84EABEE11F1B7341B5E4DC3",
+      "routeName": "Луганск - Ростов-на-Дону",
+      "fromPoint": "B04282C4B76A228B11F10E94F6A7A39B",
+      "toPoint": "B03E8B9715DB150811F10B209E4DC5B8",
+      "serviceId": "B03D8D72EECD083711F1028C8C69356B",
+      "serviceName": "Грузоперевозка Грозный  - Ростов-на-Дону",
+      "period": "2026-02-05T00:00:00",
+      "density": 250.0,
+      "minPrice": 500.0,
+      "limV": 0.0,
+      "limW": 0.0,
+      "schemeName": "Грозный  - Ростов-на-Дону ПРАЙС",
+      "tiers": [
+        {
+          "line": 1,
+          "weightTo": 250.01,
+          "pricePerKg": 8.4,
+          "volTo": 1.01,
+          "pricePerM3": 2100.0
+        },
+        {
+          "line": 2,
+          "weightTo": 1250.01,
+          "pricePerKg": 8.0,
+          "volTo": 5.01,
+          "pricePerM3": 2000.0
+        },
+        {
+          "line": 3,
+          "weightTo": 2500.01,
+          "pricePerKg": 7.6,
+          "volTo": 10.01,
+          "pricePerM3": 1900.0
+        },
+        {
+          "line": 4,
+          "weightTo": 5000.01,
+          "pricePerKg": 7.2,
+          "volTo": 20.01,
+          "pricePerM3": 1800.0
+        },
+        {
+          "line": 5,
+          "weightTo": 20000.01,
+          "pricePerKg": 6.8,
+          "volTo": 80.01,
+          "pricePerM3": 1700.0
+        }
+      ]
+    },
+    {
+      "routeId": "B0E1A1643CFBD78111F1C94FA70BE2B4",
+      "routeName": "Москва - Нальчик",
+      "fromPoint": "B03D8D72EECD083711F103368468D525",
+      "toPoint": "B0E1A1643CFBD78111F1C94FCC908FB1",
+      "serviceId": "B0E1A1643CFBD78111F1C950C383C95B",
+      "serviceName": "Грузоперевозка Москва - Нальчик",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B0F3A25B5FE9A97411F1E1A4DD013C0E",
+      "routeName": "Краснодар - Москва ",
+      "fromPoint": "B04282C4B76A228B11F10E94FECD7675",
+      "toPoint": "B03D8D72EECD083711F103368468D525",
+      "serviceId": "00000000000000000000000000000000",
+      "serviceName": null,
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    },
+    {
+      "routeId": "B105CF7810B7B61511F1E98EEDB22D76",
+      "routeName": "Волжский-Урус-Маратан",
+      "fromPoint": "B105CF7810B7B61511F1E98EC9F5A7FB",
+      "toPoint": "B105CF7810B7B61511F1E98EDBA0FE48",
+      "serviceId": "B105CF7810B7B61511F1E98EEA8D9D93",
+      "serviceName": "Грузоперевозка Волжский - Урус-Мартан",
+      "period": null,
+      "density": null,
+      "minPrice": null,
+      "limV": 0,
+      "limW": 0,
+      "schemeName": null,
+      "tiers": []
+    }
+  ],
+  "extraServices": [
+    {
+      "id": "B03E8B9715DB150811F107EB237F720C",
+      "name": "Страхование груза",
+      "kind": "Страхование",
+      "minCost": 0.0,
+      "cost": 0.4
+    },
+    {
+      "id": "B03E8B9715DB150811F107EC68FCD63D",
+      "name": "Паллетирование",
+      "kind": "Паллетирование",
+      "minCost": 500.0,
+      "cost": 500.0
+    },
+    {
+      "id": "B03E8B9715DB150811F107F1882C5560",
+      "name": "Коммерческая почта",
+      "kind": "КоммерческаяПочта",
+      "minCost": 30.0,
+      "cost": 30.0
+    },
+    {
+      "id": "B03E8B9715DB150811F107F2B7C68C74",
+      "name": "Мягкая упаковка",
+      "kind": "МягкаяУпаковка",
+      "minCost": 300.0,
+      "cost": 300.0
+    },
+    {
+      "id": "B03E8B9715DB150811F107F2D2CA6346",
+      "name": "Хранение",
+      "kind": "СверхнормативноеХранение",
+      "minCost": 100.0,
+      "cost": 200.0
+    },
+    {
+      "id": "B03E8B9715DB150811F107F37929ABEA",
+      "name": "Жесткая упаковка",
+      "kind": "ЖесткаяУпаковка",
+      "minCost": 700.0,
+      "cost": 1500.0
+    },
+    {
+      "id": "B04282C4B76A228B11F10E925D647545",
+      "name": "СМС оповещение",
+      "kind": "СМС",
+      "minCost": 50.0,
+      "cost": 50.0
+    },
+    {
+      "id": "B04282C4B76A228B11F10EFFC108F37B",
+      "name": "Температурный режим",
+      "kind": "ТемпературныйРежим",
+      "minCost": 10000.0,
+      "cost": 10000.0
+    },
+    {
+      "id": "B04282C4B76A228B11F10F02E5972E45",
+      "name": "Наложенный платеж",
+      "kind": "НаложенныйПлатеж",
+      "minCost": 0.0,
+      "cost": 0.0
+    },
+    {
+      "id": "B04282C4B76A228B11F10F02F597709C",
+      "name": "Негабаритный груз",
+      "kind": "НегабаритныйГруз",
+      "minCost": 0.0,
+      "cost": 0.0
+    },
+    {
+      "id": "B04282C4B76A228B11F10F0319C27093",
+      "name": "ПРР (погрузочные-разгрузочные работы)",
+      "kind": "ПРР",
+      "minCost": 500.0,
+      "cost": 500.0
+    },
+    {
+      "id": "B04282C4B76A228B11F10F063D4DBD11",
+      "name": "Анонимное оформление груза",
+      "kind": "АнонимноеОформлениеГруза",
+      "minCost": 1000.0,
+      "cost": 1000.0
+    }
+  ],
+  "aeServices": [
+    {
+      "id": "B04282C4B76A228B11F10F04E6D7D6A9",
+      "name": "Автоэкспедирование по г.Грозный",
+      "pointId": "B03E8B9715DB150811F10B20B3A73A4B",
+      "schemeName": "Автоэкспедирование по Г.Грозный",
+      "rows": [
+        {
+          "line": 1,
+          "wTo": 60.0,
+          "vTo": 0.15,
+          "lTo": 0.5,
+          "wiTo": 0.5,
+          "hTo": 0.5,
+          "price": 700.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 2,
+          "wTo": 80.0,
+          "vTo": 0.2,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 800.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 3,
+          "wTo": 100.0,
+          "vTo": 0.5,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 1000.0,
+          "priceKm": 40.0
+        },
+        {
+          "line": 4,
+          "wTo": 150.0,
+          "vTo": 0.6,
+          "lTo": 1.2,
+          "wiTo": 1.2,
+          "hTo": 1.2,
+          "price": 1100.0,
+          "priceKm": 40.0
+        },
+        {
+          "line": 5,
+          "wTo": 300.0,
+          "vTo": 1.2,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 1300.0,
+          "priceKm": 40.0
+        },
+        {
+          "line": 6,
+          "wTo": 500.0,
+          "vTo": 2.0,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 1300.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 7,
+          "wTo": 750.0,
+          "vTo": 3.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 1300.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 8,
+          "wTo": 1000.0,
+          "vTo": 4.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 1500.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 9,
+          "wTo": 1250.0,
+          "vTo": 5.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 2000.0,
+          "priceKm": 50.0
+        },
+        {
+          "line": 10,
+          "wTo": 1500.0,
+          "vTo": 6.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 2300.0,
+          "priceKm": 50.0
+        },
+        {
+          "line": 11,
+          "wTo": 2000.0,
+          "vTo": 8.0,
+          "lTo": 4.0,
+          "wiTo": 2.1,
+          "hTo": 2.1,
+          "price": 2700.0,
+          "priceKm": 55.0
+        },
+        {
+          "line": 12,
+          "wTo": 3000.0,
+          "vTo": 12.0,
+          "lTo": 4.0,
+          "wiTo": 2.2,
+          "hTo": 2.2,
+          "price": 3000.0,
+          "priceKm": 55.0
+        },
+        {
+          "line": 13,
+          "wTo": 5000.0,
+          "vTo": 20.0,
+          "lTo": 5.0,
+          "wiTo": 2.3,
+          "hTo": 2.3,
+          "price": 5500.0,
+          "priceKm": 60.0
+        },
+        {
+          "line": 14,
+          "wTo": 10000.0,
+          "vTo": 40.0,
+          "lTo": 6.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 7500.0,
+          "priceKm": 60.0
+        },
+        {
+          "line": 15,
+          "wTo": 20000.0,
+          "vTo": 88.0,
+          "lTo": 13.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 12000.0,
+          "priceKm": 60.0
+        }
+      ]
+    },
+    {
+      "id": "B04282C4B76A228B11F10F0504E5B67F",
+      "name": "Автоэкспедирование по г.Хасавюрт",
+      "pointId": "B03E8B9715DB150811F10B1E86CF968B",
+      "schemeName": "Автоэкспедирование по Г.Хасавюрт",
+      "rows": [
+        {
+          "line": 1,
+          "wTo": 60.0,
+          "vTo": 0.15,
+          "lTo": 0.5,
+          "wiTo": 0.5,
+          "hTo": 0.5,
+          "price": 850.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 2,
+          "wTo": 80.0,
+          "vTo": 0.2,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 850.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 3,
+          "wTo": 100.0,
+          "vTo": 0.5,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 850.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 4,
+          "wTo": 150.0,
+          "vTo": 0.6,
+          "lTo": 1.2,
+          "wiTo": 1.2,
+          "hTo": 1.2,
+          "price": 850.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 5,
+          "wTo": 300.0,
+          "vTo": 1.5,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 850.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 6,
+          "wTo": 500.0,
+          "vTo": 2.0,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 900.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 7,
+          "wTo": 750.0,
+          "vTo": 3.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 900.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 8,
+          "wTo": 900.0,
+          "vTo": 4.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 1000.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 9,
+          "wTo": 1000.0,
+          "vTo": 5.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 1000.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 10,
+          "wTo": 1500.0,
+          "vTo": 8.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 1800.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 11,
+          "wTo": 2000.0,
+          "vTo": 10.0,
+          "lTo": 4.0,
+          "wiTo": 2.1,
+          "hTo": 2.1,
+          "price": 2000.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 12,
+          "wTo": 3000.0,
+          "vTo": 15.0,
+          "lTo": 4.0,
+          "wiTo": 2.2,
+          "hTo": 2.2,
+          "price": 2900.0,
+          "priceKm": 40.0
+        },
+        {
+          "line": 13,
+          "wTo": 4500.0,
+          "vTo": 25.0,
+          "lTo": 5.0,
+          "wiTo": 2.3,
+          "hTo": 2.3,
+          "price": 4000.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 14,
+          "wTo": 10000.0,
+          "vTo": 40.0,
+          "lTo": 6.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 10000.0,
+          "priceKm": 50.0
+        },
+        {
+          "line": 15,
+          "wTo": 20000.0,
+          "vTo": 88.0,
+          "lTo": 13.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 15000.0,
+          "priceKm": 50.0
+        }
+      ]
+    },
+    {
+      "id": "B04282C4B76A228B11F10F0516F60678",
+      "name": "Автоэкспедирование по г.Махачкала",
+      "pointId": "B03D8D72EECD083711F103368EE81629",
+      "schemeName": "Автоэкспедирование по Г.Махачкала",
+      "rows": [
+        {
+          "line": 1,
+          "wTo": 60.0,
+          "vTo": 0.15,
+          "lTo": 0.5,
+          "wiTo": 0.5,
+          "hTo": 0.5,
+          "price": 1000.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 2,
+          "wTo": 80.0,
+          "vTo": 0.2,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 1100.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 3,
+          "wTo": 100.0,
+          "vTo": 0.5,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 1200.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 4,
+          "wTo": 150.0,
+          "vTo": 0.6,
+          "lTo": 1.2,
+          "wiTo": 1.2,
+          "hTo": 1.2,
+          "price": 1200.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 5,
+          "wTo": 300.0,
+          "vTo": 1.5,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 1300.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 6,
+          "wTo": 500.0,
+          "vTo": 2.0,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 1500.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 7,
+          "wTo": 750.0,
+          "vTo": 3.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 1600.0,
+          "priceKm": 40.0
+        },
+        {
+          "line": 8,
+          "wTo": 1000.0,
+          "vTo": 4.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 2000.0,
+          "priceKm": 40.0
+        },
+        {
+          "line": 9,
+          "wTo": 1250.0,
+          "vTo": 6.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 2400.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 10,
+          "wTo": 1500.0,
+          "vTo": 8.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 2500.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 11,
+          "wTo": 2000.0,
+          "vTo": 12.0,
+          "lTo": 4.0,
+          "wiTo": 2.1,
+          "hTo": 2.1,
+          "price": 2600.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 12,
+          "wTo": 3000.0,
+          "vTo": 16.0,
+          "lTo": 4.0,
+          "wiTo": 2.2,
+          "hTo": 2.2,
+          "price": 4500.0,
+          "priceKm": 50.0
+        },
+        {
+          "line": 13,
+          "wTo": 5000.0,
+          "vTo": 25.0,
+          "lTo": 5.0,
+          "wiTo": 2.3,
+          "hTo": 2.3,
+          "price": 6500.0,
+          "priceKm": 50.0
+        },
+        {
+          "line": 14,
+          "wTo": 10000.0,
+          "vTo": 40.0,
+          "lTo": 6.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 10000.0,
+          "priceKm": 55.0
+        },
+        {
+          "line": 15,
+          "wTo": 20000.0,
+          "vTo": 88.0,
+          "lTo": 13.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 15000.0,
+          "priceKm": 60.0
+        }
+      ]
+    },
+    {
+      "id": "B04282C4B76A228B11F10F0531364067",
+      "name": "Автоэкспедирование по г.Ростов-на-Дону",
+      "pointId": "B03E8B9715DB150811F10B209E4DC5B8",
+      "schemeName": "Автоэкспедирование по Г.Ростов-на-Дону",
+      "rows": [
+        {
+          "line": 1,
+          "wTo": 60.0,
+          "vTo": 0.15,
+          "lTo": 0.5,
+          "wiTo": 0.5,
+          "hTo": 0.5,
+          "price": 500.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 2,
+          "wTo": 80.0,
+          "vTo": 0.2,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 600.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 3,
+          "wTo": 100.0,
+          "vTo": 0.5,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 800.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 4,
+          "wTo": 150.0,
+          "vTo": 0.6,
+          "lTo": 1.5,
+          "wiTo": 1.2,
+          "hTo": 1.2,
+          "price": 1000.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 5,
+          "wTo": 300.0,
+          "vTo": 1.2,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 1250.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 6,
+          "wTo": 500.0,
+          "vTo": 2.0,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 1400.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 7,
+          "wTo": 750.0,
+          "vTo": 3.0,
+          "lTo": 1.8,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 1650.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 8,
+          "wTo": 1000.0,
+          "vTo": 4.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 1800.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 9,
+          "wTo": 1250.0,
+          "vTo": 5.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 2000.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 10,
+          "wTo": 1500.0,
+          "vTo": 6.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 2500.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 11,
+          "wTo": 2000.0,
+          "vTo": 8.0,
+          "lTo": 4.0,
+          "wiTo": 2.1,
+          "hTo": 2.1,
+          "price": 3500.0,
+          "priceKm": 40.0
+        },
+        {
+          "line": 12,
+          "wTo": 3000.0,
+          "vTo": 12.0,
+          "lTo": 4.0,
+          "wiTo": 2.2,
+          "hTo": 2.2,
+          "price": 5500.0,
+          "priceKm": 40.0
+        },
+        {
+          "line": 13,
+          "wTo": 5000.0,
+          "vTo": 20.0,
+          "lTo": 5.0,
+          "wiTo": 2.3,
+          "hTo": 2.3,
+          "price": 7800.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 14,
+          "wTo": 10000.0,
+          "vTo": 40.0,
+          "lTo": 6.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 10000.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 15,
+          "wTo": 20000.0,
+          "vTo": 88.0,
+          "lTo": 13.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 15000.0,
+          "priceKm": 45.0
+        }
+      ]
+    },
+    {
+      "id": "B04282C4B76A228B11F10F053A788B20",
+      "name": "Автоэкспедирование по г.Москва",
+      "pointId": "B03D8D72EECD083711F103368468D525",
+      "schemeName": "Автоэкспедирование по Г.Москва",
+      "rows": [
+        {
+          "line": 1,
+          "wTo": 60.0,
+          "vTo": 0.2,
+          "lTo": 0.5,
+          "wiTo": 0.5,
+          "hTo": 0.5,
+          "price": 1250.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 2,
+          "wTo": 80.0,
+          "vTo": 0.3,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 1500.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 3,
+          "wTo": 100.0,
+          "vTo": 0.5,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 1600.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 4,
+          "wTo": 150.0,
+          "vTo": 0.7,
+          "lTo": 1.2,
+          "wiTo": 1.2,
+          "hTo": 1.2,
+          "price": 2000.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 5,
+          "wTo": 300.0,
+          "vTo": 1.5,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 2200.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 6,
+          "wTo": 500.0,
+          "vTo": 2.0,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 2500.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 7,
+          "wTo": 750.0,
+          "vTo": 3.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 3000.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 8,
+          "wTo": 1000.0,
+          "vTo": 4.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 3400.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 9,
+          "wTo": 1250.0,
+          "vTo": 6.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 4200.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 10,
+          "wTo": 1500.0,
+          "vTo": 8.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 4400.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 11,
+          "wTo": 2000.0,
+          "vTo": 12.0,
+          "lTo": 4.0,
+          "wiTo": 2.1,
+          "hTo": 2.1,
+          "price": 6000.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 12,
+          "wTo": 3000.0,
+          "vTo": 16.0,
+          "lTo": 4.0,
+          "wiTo": 2.2,
+          "hTo": 2.2,
+          "price": 8400.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 13,
+          "wTo": 5000.0,
+          "vTo": 20.0,
+          "lTo": 5.0,
+          "wiTo": 2.3,
+          "hTo": 2.3,
+          "price": 10000.0,
+          "priceKm": 50.0
+        },
+        {
+          "line": 14,
+          "wTo": 10000.0,
+          "vTo": 40.0,
+          "lTo": 6.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 17000.0,
+          "priceKm": 55.0
+        },
+        {
+          "line": 15,
+          "wTo": 20000.0,
+          "vTo": 88.0,
+          "lTo": 13.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 30000.0,
+          "priceKm": 60.0
+        }
+      ]
+    },
+    {
+      "id": "B04282C4B76A228B11F10F054BEC8884",
+      "name": "Автоэкспедирование по г.Москва (МастерТранс)",
+      "pointId": "B03D8D72EECD083711F103368468D525",
+      "schemeName": "Автоэкспедирование по Г.Москва",
+      "rows": [
+        {
+          "line": 1,
+          "wTo": 60.0,
+          "vTo": 0.2,
+          "lTo": 0.5,
+          "wiTo": 0.5,
+          "hTo": 0.5,
+          "price": 1250.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 2,
+          "wTo": 80.0,
+          "vTo": 0.3,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 1500.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 3,
+          "wTo": 100.0,
+          "vTo": 0.5,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 1600.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 4,
+          "wTo": 150.0,
+          "vTo": 0.7,
+          "lTo": 1.2,
+          "wiTo": 1.2,
+          "hTo": 1.2,
+          "price": 2000.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 5,
+          "wTo": 300.0,
+          "vTo": 1.5,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 2200.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 6,
+          "wTo": 500.0,
+          "vTo": 2.0,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 2500.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 7,
+          "wTo": 750.0,
+          "vTo": 3.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 3000.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 8,
+          "wTo": 1000.0,
+          "vTo": 4.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 3400.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 9,
+          "wTo": 1250.0,
+          "vTo": 6.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 4200.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 10,
+          "wTo": 1500.0,
+          "vTo": 8.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 4400.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 11,
+          "wTo": 2000.0,
+          "vTo": 12.0,
+          "lTo": 4.0,
+          "wiTo": 2.1,
+          "hTo": 2.1,
+          "price": 6000.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 12,
+          "wTo": 3000.0,
+          "vTo": 16.0,
+          "lTo": 4.0,
+          "wiTo": 2.2,
+          "hTo": 2.2,
+          "price": 8400.0,
+          "priceKm": 45.0
+        },
+        {
+          "line": 13,
+          "wTo": 5000.0,
+          "vTo": 20.0,
+          "lTo": 5.0,
+          "wiTo": 2.3,
+          "hTo": 2.3,
+          "price": 10000.0,
+          "priceKm": 50.0
+        },
+        {
+          "line": 14,
+          "wTo": 10000.0,
+          "vTo": 40.0,
+          "lTo": 6.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 17000.0,
+          "priceKm": 55.0
+        },
+        {
+          "line": 15,
+          "wTo": 20000.0,
+          "vTo": 88.0,
+          "lTo": 13.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 30000.0,
+          "priceKm": 60.0
+        }
+      ]
+    },
+    {
+      "id": "B04282C4B76A228B11F10F055889F924",
+      "name": "Автоэкспедирование по г.Пятигорск",
+      "pointId": "B04282C4B76A228B11F10E95055946AD",
+      "schemeName": "Автоэкспедирование по Г.Пятигорск",
+      "rows": [
+        {
+          "line": 1,
+          "wTo": 60.0,
+          "vTo": 0.15,
+          "lTo": 0.5,
+          "wiTo": 0.5,
+          "hTo": 0.5,
+          "price": 700.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 2,
+          "wTo": 80.0,
+          "vTo": 0.2,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 750.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 3,
+          "wTo": 100.0,
+          "vTo": 0.5,
+          "lTo": 1.2,
+          "wiTo": 1.0,
+          "hTo": 1.0,
+          "price": 800.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 4,
+          "wTo": 150.0,
+          "vTo": 0.6,
+          "lTo": 1.2,
+          "wiTo": 1.2,
+          "hTo": 1.2,
+          "price": 850.0,
+          "priceKm": 25.0
+        },
+        {
+          "line": 5,
+          "wTo": 300.0,
+          "vTo": 1.2,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 950.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 6,
+          "wTo": 500.0,
+          "vTo": 2.0,
+          "lTo": 1.8,
+          "wiTo": 1.5,
+          "hTo": 1.5,
+          "price": 1000.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 7,
+          "wTo": 750.0,
+          "vTo": 3.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 1300.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 8,
+          "wTo": 1000.0,
+          "vTo": 4.0,
+          "lTo": 3.0,
+          "wiTo": 1.8,
+          "hTo": 1.8,
+          "price": 1500.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 9,
+          "wTo": 1250.0,
+          "vTo": 6.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 1800.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 10,
+          "wTo": 1500.0,
+          "vTo": 8.0,
+          "lTo": 3.0,
+          "wiTo": 2.0,
+          "hTo": 2.0,
+          "price": 2000.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 11,
+          "wTo": 2000.0,
+          "vTo": 12.0,
+          "lTo": 4.0,
+          "wiTo": 2.1,
+          "hTo": 2.1,
+          "price": 2500.0,
+          "priceKm": 30.0
+        },
+        {
+          "line": 12,
+          "wTo": 3000.0,
+          "vTo": 16.0,
+          "lTo": 4.0,
+          "wiTo": 2.2,
+          "hTo": 2.2,
+          "price": 4000.0,
+          "priceKm": 35.0
+        },
+        {
+          "line": 13,
+          "wTo": 5000.0,
+          "vTo": 25.0,
+          "lTo": 5.0,
+          "wiTo": 2.3,
+          "hTo": 2.3,
+          "price": 7000.0,
+          "priceKm": 40.0
+        },
+        {
+          "line": 14,
+          "wTo": 10000.0,
+          "vTo": 40.0,
+          "lTo": 6.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 10000.0,
+          "priceKm": 40.0
+        },
+        {
+          "line": 15,
+          "wTo": 20000.0,
+          "vTo": 88.0,
+          "lTo": 13.0,
+          "wiTo": 2.4,
+          "hTo": 2.4,
+          "price": 12000.0,
+          "priceKm": 45.0
+        }
+      ]
+    },
+    {
+      "id": "B04282C4B76A228B11F10F0566F6A5F8",
+      "name": "Автоэкспедирование по г.Краснодар",
+      "pointId": "B04282C4B76A228B11F10E94FECD7675",
+      "schemeName": null,
+      "rows": []
+    }
+  ],
+  "transitHours": {
+    "B03D8D72EECD083711F103368468D525:B03E8B9715DB150811F10B1E86CF968B": {
+      "count": 2864,
+      "medianHours": 48.0
+    },
+    "B03D8D72EECD083711F103368468D525:B03E8B9715DB150811F10B20B3A73A4B": {
+      "count": 1205,
+      "medianHours": 54
+    },
+    "B03D8D72EECD083711F103368468D525:B03D8D72EECD083711F103368EE81629": {
+      "count": 797,
+      "medianHours": 55
+    },
+    "B095CE3A9686695311F1756287B89050:B03E8B9715DB150811F10B1E86CF968B": {
+      "count": 316,
+      "medianHours": 47.0
+    },
+    "B03E8B9715DB150811F10B209E4DC5B8:B04282C4B76A228B11F10E95055946AD": {
+      "count": 15,
+      "medianHours": 25
+    },
+    "B03D8D72EECD083711F103368468D525:B04282C4B76A228B11F10E95055946AD": {
+      "count": 166,
+      "medianHours": 47.0
+    },
+    "B03D8D72EECD083711F103368468D525:B03E8B9715DB150811F10B209E4DC5B8": {
+      "count": 102,
+      "medianHours": 25.5
+    },
+    "B095CE3A9686695311F175625B602ABA:B03E8B9715DB150811F10B20B3A73A4B": {
+      "count": 227,
+      "medianHours": 52
+    },
+    "B095CE3A9686695311F175625B602ABA:B03E8B9715DB150811F10B1E86CF968B": {
+      "count": 180,
+      "medianHours": 48.0
+    },
+    "B095CE3A9686695311F1756287B89050:B03E8B9715DB150811F10B209E4DC5B8": {
+      "count": 14,
+      "medianHours": 23.5
+    },
+    "B095CE3A9686695311F1756287B89050:B03D8D72EECD083711F103368EE81629": {
+      "count": 117,
+      "medianHours": 54
+    },
+    "B03E8B9715DB150811F10B20B3A73A4B:B03D8D72EECD083711F103368468D525": {
+      "count": 33,
+      "medianHours": 95
+    },
+    "B03E8B9715DB150811F10B209E4DC5B8:B03E8B9715DB150811F10B20B3A73A4B": {
+      "count": 38,
+      "medianHours": 31.0
+    },
+    "B03E8B9715DB150811F10B209E4DC5B8:B03E8B9715DB150811F10B1E86CF968B": {
+      "count": 127,
+      "medianHours": 31
+    },
+    "B095CE3A9686695311F1756287B89050:B04282C4B76A228B11F10E95055946AD": {
+      "count": 28,
+      "medianHours": 47.5
+    },
+    "B095CE3A9686695311F1756287B89050:B03E8B9715DB150811F10B20B3A73A4B": {
+      "count": 288,
+      "medianHours": 52.0
+    },
+    "B04282C4B76A228B11F10E94FECD7675:B03D8D72EECD083711F103368468D525": {
+      "count": 1,
+      "medianHours": 23
+    },
+    "B03E8B9715DB150811F10B209E4DC5B8:B03D8D72EECD083711F103368EE81629": {
+      "count": 33,
+      "medianHours": 49
+    },
+    "B095CE3A9686695311F175625B602ABA:B04282C4B76A228B11F10E95055946AD": {
+      "count": 106,
+      "medianHours": 44.5
+    },
+    "B095CE3A9686695311F175625B602ABA:B03D8D72EECD083711F103368EE81629": {
+      "count": 13,
+      "medianHours": 50
+    },
+    "B03D8D72EECD083711F103368EE81629:B03E8B9715DB150811F10B20B3A73A4B": {
+      "count": 17,
+      "medianHours": 17
+    },
+    "B095CE3A9686695311F175625B602ABA:B03E8B9715DB150811F10B209E4DC5B8": {
+      "count": 1,
+      "medianHours": 23
+    },
+    "B03E8B9715DB150811F10B1E86CF968B:B03D8D72EECD083711F103368468D525": {
+      "count": 30,
+      "medianHours": 91.0
+    },
+    "B03D8D72EECD083711F103368EE81629:B03D8D72EECD083711F103368468D525": {
+      "count": 13,
+      "medianHours": 95
+    },
+    "B03D8D72EECD083711F103368468D525:B04282C4B76A228B11F10E94FECD7675": {
+      "count": 15,
+      "medianHours": 72
+    },
+    "B03D8D72EECD083711F103368EE81629:B03E8B9715DB150811F10B209E4DC5B8": {
+      "count": 1,
+      "medianHours": 67
+    },
+    "B03E8B9715DB150811F10B209E4DC5B8:B04282C4B76A228B11F10E94F6A7A39B": {
+      "count": 1,
+      "medianHours": 14
+    },
+    "B03D8D72EECD083711F103368468D525:B096CE3A9686695311F1793D60AF0EB8": {
+      "count": 1,
+      "medianHours": 24
+    },
+    "B04282C4B76A228B11F10E95055946AD:B03D8D72EECD083711F103368468D525": {
+      "count": 2,
+      "medianHours": 166.0
+    },
+    "B095CE3A9686695311F1756290B413E0:B03E8B9715DB150811F10B1E86CF968B": {
+      "count": 2,
+      "medianHours": 37.5
+    },
+    "B095CE3A9686695311F1756290B413E0:B03D8D72EECD083711F103368EE81629": {
+      "count": 1,
+      "medianHours": 52
+    },
+    "B03E8B9715DB150811F10B1E86CF968B:B03E8B9715DB150811F10B209E4DC5B8": {
+      "count": 4,
+      "medianHours": 105.0
+    },
+    "B095CE3A9686695311F175625B602ABA:B04282C4B76A228B11F10E94FECD7675": {
+      "count": 1,
+      "medianHours": 25
+    },
+    "B03E8B9715DB150811F10B209E4DC5B8:B03D8D72EECD083711F103368468D525": {
+      "count": 4,
+      "medianHours": 47.0
+    },
+    "B03E8B9715DB150811F10B209E4DC5B8:B04282C4B76A228B11F10E94EE751211": {
+      "count": 2,
+      "medianHours": 57.0
+    },
+    "B04282C4B76A228B11F10E95055946AD:B03E8B9715DB150811F10B209E4DC5B8": {
+      "count": 1,
+      "medianHours": 13
+    },
+    "B03E8B9715DB150811F10B1E86CF968B:B03D8D72EECD083711F103368EE81629": {
+      "count": 2,
+      "medianHours": 19.0
+    },
+    "B03E8B9715DB150811F10B1E86CF968B:B03E8B9715DB150811F10B20B3A73A4B": {
+      "count": 6,
+      "medianHours": 55.0
+    },
+    "B095CE3A9686695311F1756290B413E0:B03E8B9715DB150811F10B20B3A73A4B": {
+      "count": 2,
+      "medianHours": 49.5
+    },
+    "B03E8B9715DB150811F10B20B3A73A4B:B03E8B9715DB150811F10B1E86CF968B": {
+      "count": 9,
+      "medianHours": 5
+    },
+    "B03E8B9715DB150811F10B20B3A73A4B:B03E8B9715DB150811F10B209E4DC5B8": {
+      "count": 1,
+      "medianHours": 10
+    },
+    "B03E8B9715DB150811F10B1E86CF968B:B04282C4B76A228B11F10E95055946AD": {
+      "count": 1,
+      "medianHours": 1
+    }
+  }
+}
